@@ -1,2 +1,3 @@
 
-Workflow e Metodologia: Utilização de repositórios públicos descentralizados, branch protection e validação por Pull Requests.
+
+Instruções de Execução: Clonar o repositório principal via git clone e abrir a estrutura em ambiente de desenvolvimento local.
