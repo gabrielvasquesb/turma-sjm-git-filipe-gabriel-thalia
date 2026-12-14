@@ -1,2 +1,2 @@
 
-[Projeto 01]: Website Institucional e Portfólio da Turma Tech SJM
+[Projeto 02]: Sistema de Controlo de Versões Colaborativo com Implementação de Pull Requests e Code Reviews Técnicos
