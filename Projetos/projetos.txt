@@ -1,2 +1,2 @@
 
-[Projeto 02]: Sistema de Controlo de Versões Colaborativo com Implementação de Pull Requests e Code Reviews Técnicos
+Workflow e Metodologia: Utilização de repositórios públicos descentralizados, branch protection e validação por Pull Requests.
